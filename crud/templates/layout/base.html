@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/output.css' %}">
+    <title>{% block 'title' %}Dashboard{% endblock 'title' %}</title>
+</head>
+<body class="bg-gray-50">
+
+    {% include "include/Sidebar.html" %}
+
+    <!-- MAIN WRAPPER -->
+    <!-- Removed pt-20. Added pt-2 to give a tiny bit of breathing room at the top -->
+   <div class="sm:ml-64 p-4 pt-20"> 
+    {% block 'content' %}{% endblock 'content' %}
+</div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+</body>
+</html>
